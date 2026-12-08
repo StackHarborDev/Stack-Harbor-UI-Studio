@@ -1,0 +1,100 @@
+.shui-app { min-height: 100vh; overflow: clip; background: var(--shui-canvas); }
+.shui-container { width: min(var(--shui-container), calc(100% - 48px)); margin-inline: auto; }
+.shui-section { position: relative; padding-block: 64px; }
+.shui-section--compact { padding-block: 36px; }
+.shui-section__head { display: flex; align-items: end; justify-content: space-between; gap: 24px; margin-bottom: 24px; }
+.shui-section__copy { display: grid; gap: 9px; }
+.shui-stack { display: flex; flex-direction: column; gap: 16px; }
+.shui-stack--sm { gap: 8px; }
+.shui-stack--lg { gap: 24px; }
+.shui-cluster { display: flex; align-items: center; flex-wrap: wrap; gap: 12px; }
+.shui-cluster--between { justify-content: space-between; }
+.shui-grid { display: grid; gap: 18px; }
+.shui-grid--2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.shui-grid--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.shui-grid--4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+
+.shui-topbar {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  border-bottom: 1px solid rgba(224, 231, 241, .78);
+  background: rgba(250, 252, 255, .86);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+}
+.shui-topbar__inner {
+  width: min(var(--shui-container), calc(100% - 48px));
+  min-height: var(--shui-header-height);
+  margin-inline: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+.shui-brand { display: inline-flex; align-items: center; gap: 11px; color: var(--shui-ink); font-size: 18px; font-weight: 800; letter-spacing: -.045em; }
+.shui-brand__mark {
+  width: 38px;
+  height: 38px;
+  display: grid;
+  place-items: center;
+  border-radius: 13px;
+  color: white;
+  background: linear-gradient(140deg, #5c7af0, #3654d4);
+  box-shadow: 0 6px 14px rgba(72, 104, 232, .2);
+}
+.shui-brand__word-accent { color: var(--shui-primary); }
+.shui-nav { display: flex; align-items: center; gap: 30px; color: #586981; font-size: 13px; font-weight: 650; }
+.shui-nav a { transition: color var(--shui-duration-fast) ease; }
+.shui-nav a:hover,
+.shui-nav a[aria-current="page"] { color: var(--shui-primary); }
+.shui-topbar__actions { display: flex; align-items: center; gap: 10px; }
+
+.shui-hero {
+  position: relative;
+  isolation: isolate;
+  padding-block: 76px 58px;
+}
+.shui-hero::before {
+  position: absolute;
+  z-index: -1;
+  inset: 0 -8vw;
+  content: "";
+  background:
+    radial-gradient(ellipse at 76% 26%, rgba(107, 137, 255, .14), transparent 34%),
+    radial-gradient(ellipse at 12% 5%, rgba(42, 193, 165, .09), transparent 28%);
+  pointer-events: none;
+}
+.shui-hero__grid { display: grid; grid-template-columns: minmax(0, 1.02fr) minmax(390px, .98fr); gap: 56px; align-items: center; }
+.shui-hero__copy { display: grid; justify-items: start; gap: 20px; }
+.shui-hero__art { position: relative; min-height: 450px; display: grid; place-items: center; }
+.shui-hero__glow { position: absolute; width: 330px; aspect-ratio: 1; border-radius: 50%; background: linear-gradient(135deg, rgba(80, 111, 237, .15), rgba(21, 182, 151, .13)); filter: blur(44px); }
+.shui-orbit { position: absolute; width: min(440px, 90%); aspect-ratio: 1; border: 1px solid rgba(107, 133, 220, .14); border-radius: 50%; }
+.shui-orbit::before,
+.shui-orbit::after { position: absolute; inset: 28px; border: 1px dashed rgba(107, 133, 220, .17); border-radius: 50%; content: ""; }
+.shui-orbit::after { inset: 68px; border-style: solid; opacity: .5; }
+.shui-preview {
+  position: relative;
+  z-index: 2;
+  width: min(100%, 420px);
+  padding: 22px;
+  border: 1px solid rgba(223, 231, 243, .96);
+  border-radius: var(--shui-radius-xl);
+  background: rgba(255, 255, 255, .94);
+  box-shadow: var(--shui-shadow-float);
+  transform: rotate(-1.2deg);
+}
+.shui-preview__head { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding-bottom: 16px; border-bottom: 1px solid #edf1f7; }
+.shui-preview__body { display: grid; gap: 15px; padding-top: 18px; }
+.shui-preview__row { display: flex; align-items: center; gap: 12px; }
+.shui-preview__row-copy { flex: 1; min-width: 0; display: grid; gap: 5px; }
+.shui-preview__row-copy strong { color: var(--shui-ink-soft); font-size: 12px; }
+.shui-preview__row-copy small { color: var(--shui-muted-soft); font-size: 10px; }
+.shui-preview__value { color: var(--shui-ink); font-size: 13px; font-weight: 800; }
+
+.shui-footer {
+  padding-block: 28px 42px;
+  color: var(--shui-muted-soft);
+  font-size: 10px;
+  text-align: center;
+}

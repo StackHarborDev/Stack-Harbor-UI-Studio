@@ -1,0 +1,65 @@
+:root {
+  /* Typography */
+  --shui-font-sans: "Inter", "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  --shui-font-mono: "Cascadia Code", "SFMono-Regular", Consolas, monospace;
+
+  /* Core light palette */
+  --shui-ink: #172743;
+  --shui-ink-soft: #31435f;
+  --shui-text: #455873;
+  --shui-muted: #71809a;
+  --shui-muted-soft: #92a0b3;
+  --shui-line: #e6ebf3;
+  --shui-line-strong: #d8e0ec;
+  --shui-surface: #ffffff;
+  --shui-surface-soft: #f8fafd;
+  --shui-canvas: #f5f7fb;
+
+  /* Brand accents */
+  --shui-primary: #4868e8;
+  --shui-primary-strong: #3454d7;
+  --shui-primary-soft: #eef2ff;
+  --shui-teal: #17aa91;
+  --shui-teal-strong: #138b78;
+  --shui-teal-soft: #e9faf6;
+  --shui-amber: #e6a23b;
+  --shui-amber-soft: #fff7e9;
+  --shui-danger: #d4545d;
+  --shui-danger-soft: #fff0f1;
+  --shui-info: #2f84b8;
+  --shui-info-soft: #edf7fd;
+
+  /* Shape and spacing */
+  --shui-radius-xs: 7px;
+  --shui-radius-sm: 10px;
+  --shui-radius-md: 13px;
+  --shui-radius-lg: 18px;
+  --shui-radius-xl: 23px;
+  --shui-radius-pill: 999px;
+  --shui-space-1: 4px;
+  --shui-space-2: 8px;
+  --shui-space-3: 12px;
+  --shui-space-4: 16px;
+  --shui-space-5: 20px;
+  --shui-space-6: 24px;
+  --shui-space-8: 32px;
+  --shui-space-10: 40px;
+  --shui-space-12: 48px;
+  --shui-space-16: 64px;
+
+  /* Elevation */
+  --shui-shadow-xs: 0 2px 8px rgba(29, 49, 83, .045);
+  --shui-shadow-card: 0 10px 32px rgba(31, 50, 82, .07);
+  --shui-shadow-soft: 0 18px 48px rgba(29, 49, 83, .08);
+  --shui-shadow-float: 0 28px 70px rgba(38, 58, 105, .15);
+
+  /* Motion */
+  --shui-ease: cubic-bezier(.2, .7, .2, 1);
+  --shui-duration-fast: 160ms;
+  --shui-duration: 220ms;
+  --shui-duration-slow: 420ms;
+
+  /* Layout */
+  --shui-container: 1160px;
+  --shui-header-height: 76px;
+}

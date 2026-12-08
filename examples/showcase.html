@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f7fb">
+  <title>StackHarbor UI Foundation — Showcase</title>
+  <link rel="stylesheet" href="../styles/index.css">
+  <style>
+    /* Showcase-only composition. The reusable library lives in ../styles/ */
+    .showcase-hero-copy { display:grid; justify-items:start; gap:20px; }
+    .showcase-hero-actions { display:flex; flex-wrap:wrap; gap:12px; }
+    .showcase-metrics { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px; width:100%; margin-top:10px; }
+    .showcase-metric { padding:14px 16px; border:1px solid rgba(226,233,243,.95); border-radius:14px; background:rgba(255,255,255,.75); }
+    .showcase-metric strong { display:block; color:var(--shui-ink); font-size:19px; letter-spacing:-.04em; }
+    .showcase-metric span { color:var(--shui-muted); font-size:10px; }
+    .showcase-card-icon { width:40px; height:40px; display:grid; place-items:center; border-radius:12px; color:var(--shui-primary); background:var(--shui-primary-soft); font-size:16px; font-weight:800; }
+    .showcase-section-grid { display:grid; grid-template-columns:1.1fr .9fr; gap:18px; }
+    .showcase-check { width:23px; height:23px; display:grid; place-items:center; border-radius:7px; color:#168b76; background:#e6f8f2; font-size:12px; font-weight:900; }
+    .showcase-footer { padding:28px 0 42px; color:var(--shui-muted-soft); font-size:10px; text-align:center; }
+    @media(max-width:720px) { .showcase-section-grid{grid-template-columns:1fr}.showcase-metrics{grid-template-columns:1fr 1fr}.showcase-metric:last-child{grid-column:1/-1} }
+  </style>
+</head>
+<body>
+  <div class="shui-app">
+    <header class="shui-topbar">
+      <div class="shui-topbar__inner">
+        <a class="shui-brand" href="#top" aria-label="Studio home">
+          <span class="shui-brand__mark">S</span>
+          <span>Studio<span class="shui-brand__word-accent">.</span></span>
+        </a>
+        <nav class="shui-nav" aria-label="Main navigation">
+          <a href="#foundations" aria-current="page">Foundations</a>
+          <a href="#components">Components</a>
+          <a href="#patterns">Patterns</a>
+        </nav>
+        <div class="shui-topbar__actions">
+          <a class="shui-btn shui-btn--secondary shui-btn--sm" href="#components">Explore styles</a>
+          <a class="shui-btn shui-btn--primary shui-btn--sm" href="#patterns">View patterns <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="shui-hero">
+        <div class="shui-container shui-hero__grid">
+          <div class="shui-hero__copy shui-animate-rise">
+            <span class="shui-pill"><span class="shui-status-dot"></span> A thoughtful interface foundation</span>
+            <h1 class="shui-display">Make complex work feel <span class="shui-gradient-text">effortless.</span></h1>
+            <p class="shui-lead">A calm, light visual system built around clear hierarchy, soft surfaces, confident color and smooth interactions.</p>
+            <div class="showcase-hero-actions">
+              <a class="shui-btn shui-btn--primary shui-btn--lg" href="#components">Explore components <span aria-hidden="true">→</span></a>
+              <a class="shui-btn shui-btn--secondary shui-btn--lg" href="#foundations">View foundations</a>
+            </div>
+            <div class="showcase-metrics">
+              <div class="showcase-metric"><strong>Light-first</strong><span>Designed for clarity</span></div>
+              <div class="showcase-metric"><strong>Responsive</strong><span>Desktop to mobile</span></div>
+              <div class="showcase-metric"><strong>CSS only</strong><span>No JS dependency</span></div>
+            </div>
+          </div>
+
+          <div class="shui-hero__art shui-animate-rise" style="animation-delay:100ms">
+            <div class="shui-orbit"></div>
+            <div class="shui-hero__glow shui-animate-pulse"></div>
+            <article class="shui-preview shui-animate-float">
+              <div class="shui-preview__head">
+                <div>
+                  <div class="shui-kicker">Workspace overview</div>
+                  <div class="shui-title-md" style="margin-top:5px">Your progress at a glance</div>
+                </div>
+                <span class="shui-badge shui-badge--success">On track</span>
+              </div>
+              <div class="shui-preview__body">
+                <div class="shui-cluster shui-cluster--between">
+                  <span class="shui-small">Weekly completion</span>
+                  <strong class="shui-preview__value">78%</strong>
+                </div>
+                <div class="shui-progress"><div class="shui-progress__bar" style="width:78%"></div></div>
+                <div class="shui-preview__row">
+                  <span class="shui-icon-tile">✦</span>
+                  <div class="shui-preview__row-copy"><strong>Core milestones</strong><small>8 of 10 completed</small></div>
+                  <span class="shui-badge shui-badge--success">Good</span>
+                </div>
+                <div class="shui-preview__row">
+                  <span class="shui-icon-tile shui-icon-tile--teal">↗</span>
+                  <div class="shui-preview__row-copy"><strong>Recent activity</strong><small>Updated a few moments ago</small></div>
+                  <span class="shui-caption">Now</span>
+                </div>
+                <hr class="shui-divider">
+                <div class="shui-cluster shui-cluster--between">
+                  <span class="shui-small">Next milestone</span>
+                  <span class="shui-link">View details →</span>
+                </div>
+                <div class="shui-panel" style="padding:13px;background:#f8fafd">
+                  <div class="shui-cluster">
+                    <span class="showcase-check">✓</span>
+                    <div style="min-width:0;flex:1">
+                      <div class="shui-title-sm">Review the latest update</div>
+                      <p class="shui-caption">A small step towards your goal</p>
+                    </div>
+                    <span class="shui-badge shui-badge--primary">Next</span>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="shui-section shui-section--compact" id="foundations">
+        <div class="shui-container">
+          <div class="shui-section__head">
+            <div class="shui-section__copy">
+              <span class="shui-eyebrow"><span class="shui-eyebrow__dot"></span> Visual foundations</span>
+              <h2 class="shui-title-xl">A consistent visual language.</h2>
+              <p class="shui-small">The core palette, spacing rhythm and typography used throughout the system.</p>
+            </div>
+          </div>
+          <div class="shui-grid shui-grid--3">
+            <article class="shui-card shui-card--flat">
+              <div class="shui-card__head"><div><div class="shui-kicker">Color system</div><h3 class="shui-title-md" style="margin-top:6px">Calm, confident accents</h3></div></div>
+              <div class="shui-cluster" style="gap:8px">
+                <span style="width:42px;height:42px;border-radius:12px;background:#172743"></span>
+                <span style="width:42px;height:42px;border-radius:12px;background:#4868e8"></span>
+                <span style="width:42px;height:42px;border-radius:12px;background:#17aa91"></span>
+                <span style="width:42px;height:42px;border-radius:12px;background:#e6a23b"></span>
+                <span style="width:42px;height:42px;border:1px solid #e6ebf3;border-radius:12px;background:#f5f7fb"></span>
+              </div>
+              <p class="shui-small" style="margin-top:13px">Navy ink, clear blue, teal highlights and soft neutral surfaces.</p>
+            </article>
+            <article class="shui-card shui-card--flat">
+              <div class="shui-kicker">Typography</div>
+              <div style="margin-top:8px;color:var(--shui-ink);font-size:31px;font-weight:800;letter-spacing:-.06em">Aa</div>
+              <div class="shui-title-md">Inter / system sans</div>
+              <p class="shui-small" style="margin-top:8px">Expressive display headings, compact labels and relaxed body copy.</p>
+            </article>
+            <article class="shui-card shui-card--flat">
+              <div class="shui-kicker">Elevation & shape</div>
+              <div class="shui-cluster" style="margin-top:13px">
+                <div style="width:74px;height:54px;border:1px solid var(--shui-line);border-radius:18px;background:#fff;box-shadow:var(--shui-shadow-card)"></div>
+                <div style="width:74px;height:54px;border:1px solid var(--shui-line);border-radius:12px;background:#fff;box-shadow:var(--shui-shadow-xs)"></div>
+                <div style="width:74px;height:54px;border:1px solid var(--shui-line);border-radius:24px;background:linear-gradient(135deg,#fff,#f4f7ff)"></div>
+              </div>
+              <p class="shui-small" style="margin-top:13px">Rounded cards, quiet borders and soft layered shadows.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="shui-section" id="components">
+        <div class="shui-container">
+          <div class="shui-section__head">
+            <div class="shui-section__copy">
+              <span class="shui-eyebrow"><span class="shui-eyebrow__dot"></span> Component library</span>
+              <h2 class="shui-title-xl">Small pieces. One clear system.</h2>
+              <p class="shui-small">Reusable controls and surfaces that can be combined into different product experiences.</p>
+            </div>
+          </div>
+          <div class="showcase-section-grid">
+            <article class="shui-card">
+              <div class="shui-card__head"><div><div class="shui-kicker">Actions & status</div><h3 class="shui-title-md" style="margin-top:6px">Buttons and badges</h3></div></div>
+              <div class="shui-cluster">
+                <button class="shui-btn shui-btn--primary" type="button">Primary action <span aria-hidden="true">→</span></button>
+                <button class="shui-btn shui-btn--secondary" type="button">Secondary</button>
+                <button class="shui-btn shui-btn--soft" type="button">Soft action</button>
+              </div>
+              <hr class="shui-divider" style="margin-block:18px">
+              <div class="shui-cluster">
+                <span class="shui-badge shui-badge--success">Completed</span>
+                <span class="shui-badge shui-badge--primary">In progress</span>
+                <span class="shui-badge shui-badge--warning">Needs review</span>
+                <span class="shui-badge shui-badge--danger">Blocked</span>
+              </div>
+            </article>
+
+            <article class="shui-card">
+              <div class="shui-card__head"><div><div class="shui-kicker">Form controls</div><h3 class="shui-title-md" style="margin-top:6px">Inputs and selection</h3></div></div>
+              <div class="shui-stack--sm shui-stack">
+                <label class="shui-field"><span class="shui-label">Workspace name</span><input class="shui-input" type="text" value="Product workspace"></label>
+                <label class="shui-field"><span class="shui-label">Category</span><select class="shui-select"><option>Choose a category</option><option>Planning</option><option>Design</option></select></label>
+                <p class="shui-field__hint">Helper text can sit below inputs to explain the expected value.</p>
+              </div>
+            </article>
+
+            <article class="shui-card">
+              <div class="shui-card__head"><div><div class="shui-kicker">Metrics</div><h3 class="shui-title-md" style="margin-top:6px">Stat cards and progress</h3></div><span class="shui-badge shui-badge--success">+12.4%</span></div>
+              <div class="shui-grid shui-grid--2">
+                <div class="shui-stat"><span class="shui-stat__label">Total activity</span><strong class="shui-stat__value">2,480</strong><span class="shui-stat__note">Across all workspaces</span></div>
+                <div class="shui-stat"><span class="shui-stat__label">Completion</span><strong class="shui-stat__value">84%</strong><span class="shui-stat__note">This reporting period</span></div>
+              </div>
+              <div class="shui-stack shui-stack--sm" style="margin-top:19px"><div class="shui-cluster shui-cluster--between"><span class="shui-small">Overall progress</span><strong class="shui-small">84%</strong></div><div class="shui-progress"><div class="shui-progress__bar" style="width:84%"></div></div></div>
+            </article>
+
+            <article class="shui-card">
+              <div class="shui-card__head"><div><div class="shui-kicker">Feedback</div><h3 class="shui-title-md" style="margin-top:6px">Contextual messages</h3></div></div>
+              <div class="shui-stack shui-stack--sm">
+                <div class="shui-alert shui-alert--success"><span>✓</span><span>Changes saved successfully. Everything is up to date.</span></div>
+                <div class="shui-alert shui-alert--warning"><span>!</span><span>One item needs attention before you continue.</span></div>
+                <div class="shui-alert"><span>i</span><span>This is an informational note with a helpful next step.</span></div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="shui-section shui-section--compact" id="patterns">
+        <div class="shui-container">
+          <div class="shui-section__head">
+            <div class="shui-section__copy">
+              <span class="shui-eyebrow"><span class="shui-eyebrow__dot"></span> Layout patterns</span>
+              <h2 class="shui-title-xl">Ready for real product screens.</h2>
+              <p class="shui-small">Use the same foundation for dashboards, onboarding, settings, forms and reporting screens.</p>
+            </div>
+          </div>
+          <div class="shui-grid shui-grid--3">
+            <article class="shui-card shui-card--hover">
+              <span class="shui-icon-tile shui-icon-tile--large">▦</span>
+              <h3 class="shui-title-md" style="margin-top:15px">Dashboard</h3>
+              <p class="shui-small" style="margin-top:7px">Metric cards, activity lists, filters and progress indicators.</p>
+              <a class="shui-link" href="#top" style="display:inline-block;margin-top:16px">Back to top ↑</a>
+            </article>
+            <article class="shui-card shui-card--hover">
+              <span class="shui-icon-tile shui-icon-tile--teal shui-icon-tile--large">⌘</span>
+              <h3 class="shui-title-md" style="margin-top:15px">Workflow</h3>
+              <p class="shui-small" style="margin-top:7px">Step indicators, selection cards, forms and clear actions.</p>
+              <a class="shui-link" href="#components" style="display:inline-block;margin-top:16px">Explore components →</a>
+            </article>
+            <article class="shui-card shui-card--hover">
+              <span class="shui-icon-tile shui-icon-tile--amber shui-icon-tile--large">◷</span>
+              <h3 class="shui-title-md" style="margin-top:15px">Reports</h3>
+              <p class="shui-small" style="margin-top:7px">Score summaries, detail panels, status labels and insights.</p>
+              <a class="shui-link" href="#foundations" style="display:inline-block;margin-top:16px">View foundations →</a>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="shui-footer shui-container showcase-footer">A lightweight, project-agnostic visual foundation · Light theme</footer>
+  </div>
+</body>
+</html>

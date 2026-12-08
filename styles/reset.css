@@ -1,0 +1,38 @@
+*,
+*::before,
+*::after { box-sizing: border-box; }
+
+html {
+  min-width: 320px;
+  scroll-behavior: smooth;
+  text-size-adjust: 100%;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  min-width: 320px;
+  margin: 0;
+  color: var(--shui-ink);
+  background: var(--shui-canvas);
+  font-family: var(--shui-font-sans);
+  font-size: 14px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+button,
+input,
+select,
+textarea { color: inherit; font: inherit; }
+button,
+a { -webkit-tap-highlight-color: transparent; }
+a { color: inherit; text-decoration: none; }
+button { cursor: pointer; }
+button:disabled { cursor: not-allowed; }
+img,
+svg,
+video { display: block; max-width: 100%; }
+img { height: auto; }
+::selection { color: var(--shui-ink); background: rgba(72, 104, 232, .17); }
+:focus-visible { outline: 3px solid rgba(72, 104, 232, .28); outline-offset: 3px; }

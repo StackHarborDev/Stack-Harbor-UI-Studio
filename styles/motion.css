@@ -1,0 +1,26 @@
+@keyframes shui-rise-in {
+  from { opacity: 0; transform: translateY(18px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes shui-float {
+  0%, 100% { transform: translateY(0) rotate(-1deg); }
+  50% { transform: translateY(-8px) rotate(-.4deg); }
+}
+@keyframes shui-pulse-soft {
+  0%, 100% { opacity: .72; transform: scale(1); }
+  50% { opacity: 1; transform: scale(1.035); }
+}
+.shui-animate-rise { animation: shui-rise-in 650ms both; }
+.shui-animate-float { animation: shui-float 7s ease-in-out infinite; }
+.shui-animate-pulse { animation: shui-pulse-soft 4s ease-in-out infinite; }
+.shui-hover-lift { transition: transform var(--shui-duration) var(--shui-ease), box-shadow var(--shui-duration) ease; }
+.shui-hover-lift:hover { transform: translateY(-4px); box-shadow: var(--shui-shadow-soft); }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    scroll-behavior: auto !important;
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+  }
+}

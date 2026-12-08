@@ -1,0 +1,5 @@
+/*
+  Optional hosted font. No font binaries are bundled with this kit.
+  When offline or blocked, the font stack falls back to Segoe UI/system-ui.
+*/
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap");

@@ -1,0 +1,31 @@
+@media (max-width: 980px) {
+  .shui-hero__grid { grid-template-columns: 1fr; gap: 24px; }
+  .shui-hero__copy { justify-items: center; text-align: center; }
+  .shui-hero__copy .shui-lead { margin-inline: auto; }
+  .shui-hero__art { min-height: 420px; }
+  .shui-grid--4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .shui-grid--3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 720px) {
+  :root { --shui-header-height: 66px; }
+  .shui-container,
+  .shui-topbar__inner { width: min(100% - 32px, var(--shui-container)); }
+  .shui-nav { display: none; }
+  .shui-section { padding-block: 46px; }
+  .shui-hero { padding-block: 52px 40px; }
+  .shui-hero__art { min-height: 340px; }
+  .shui-grid--2,
+  .shui-grid--3,
+  .shui-grid--4 { grid-template-columns: 1fr; }
+  .shui-section__head { align-items: flex-start; flex-direction: column; }
+  .shui-card { padding: 18px; }
+  .shui-topbar__actions .shui-btn--secondary { display: none; }
+}
+
+@media (max-width: 420px) {
+  .shui-display { font-size: 39px; letter-spacing: -.055em; }
+  .shui-hero__art { min-height: 300px; }
+  .shui-preview { padding: 17px; }
+  .shui-btn { min-height: 43px; padding-inline: 15px; }
+}

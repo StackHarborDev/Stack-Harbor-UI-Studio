@@ -1,0 +1,20 @@
+{
+  "name": "@stackharbor/ui-foundation",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Project-agnostic light UI foundation: design tokens, typography, CSS components, layouts and motion.",
+  "files": [
+    "styles/",
+    "tokens/",
+    "fonts/",
+    "examples/",
+    "docs/",
+    "README.md"
+  ],
+  "exports": {
+    "./styles": "./styles/index.css",
+    "./tokens": "./tokens/tokens.css",
+    "./fonts": "./fonts/fonts.css"
+  },
+  "sideEffects": ["**/*.css"]
+}
